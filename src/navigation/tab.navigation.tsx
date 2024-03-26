@@ -1,6 +1,6 @@
 import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
 import { Home, Library, Shorts, Subscription } from "../screens";
-import { Image } from "react-native";
+import { Image, Text } from "react-native";
 
 const Tab = createBottomTabNavigator();
 
@@ -37,8 +37,6 @@ export const TabNavigation = () => {
           backgroundColor: "#0F0F0F",
           borderTopColor: "#333",
           borderTopWidth: 1,
-          paddingTop: 2,
-          paddingBottom: 2,
         },
         tabBarLabelStyle: {
           fontSize: 11.5,

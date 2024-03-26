@@ -1,26 +1,37 @@
 export const FILTER_DATA = [
   {
     id: 1,
-    title: "All",
+    icon: "/assets/icons/explore.png",
+    title: "",
   },
   {
     id: 2,
-    title: "Music",
+    title: "All",
+    icon: "",
   },
   {
     id: 3,
-    title: "Gaming",
+    title: "Music",
+    icon: "",
   },
   {
     id: 4,
-    title: "Mixes",
+    title: "Gaming",
+    icon: "",
   },
   {
     id: 5,
-    title: "Live",
+    title: "Mixes",
+    icon: "",
   },
   {
     id: 6,
+    title: "Live",
+    icon: "",
+  },
+  {
+    id: 7,
     title: "Television series",
+    icon: "",
   },
 ];

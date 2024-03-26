@@ -8,7 +8,7 @@ export default function App() {
     <NavigationContainer>
       <View className="flex-1">
         <TabNavigation />
-        <StatusBar style="auto" />
+        <StatusBar style="light" />
       </View>
     </NavigationContainer>
   );
